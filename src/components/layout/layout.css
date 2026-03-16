@@ -1,0 +1,110 @@
+/* App Layout Wrapper */
+.app-wrapper {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+/* Main Content */
+.main-content {
+  flex: 1;
+  background-color: var(--bg);
+  padding-top: 20px;
+}
+
+/* Navbar */
+.custom-navbar {
+  background: linear-gradient(135deg, #1e3c72, #2a5298);
+}
+
+.navbar-brand {
+  letter-spacing: 1px;
+  font-size: 20px;
+}
+
+/* Nav Links */
+.nav-link {
+  margin-left: 15px;
+  font-weight: 500;
+  transition: 0.3s ease;
+}
+
+.nav-link:hover {
+  color: #ffd369 !important;
+}
+
+.active-link {
+  color: #ffd369 !important;
+  font-weight: 600;
+}
+
+/* Footer */
+.footer {
+  background: var(--footer-bg);
+  color: var(--footer-text);
+}
+.footer h5 {
+  color: var(--footer-text);
+}
+.footer .text-muted {
+  color: rgba(255,255,255,0.8) !important;
+}
+.footer .social-icon {
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+  color: var(--footer-text);
+  background: transparent;
+  border-color: rgba(255,255,255,0.2);
+}
+.footer .social-icon:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.12);
+}
+.footer .link-pill {
+  display: inline-block;
+  padding: 6px 10px;
+  border-radius: 10px;
+  border: 1px solid rgba(255,255,255,0.25);
+  background: rgba(255,255,255,0.08);
+  color: var(--footer-accent);
+  transition: background-color 0.2s ease, color 0.2s ease, border-color 0.2s ease;
+  text-decoration: none;
+}
+.footer .link-pill:hover {
+  background-color: rgba(255,255,255,0.14);
+  color: var(--footer-accent);
+  border-color: rgba(255,255,255,0.35);
+  text-decoration: none;
+}
+.scroll-top {
+  border-radius: 999px;
+  padding: 6px 12px;
+  background: rgba(255,255,255,0.12);
+  border: 1px solid rgba(255,255,255,0.25);
+  color: var(--footer-text);
+}
+
+/* Dark navbar override */
+[data-theme="dark"] .custom-navbar {
+  background: linear-gradient(135deg, #0b1228, #111c3a);
+}
+
+.theme-toggle {
+  border-color: rgba(255,255,255,0.6);
+}
+
+.custom-navbar {
+  box-shadow: 0 6px 20px rgba(0,0,0,0.15);
+}
+.nav-link.active-link {
+  position: relative;
+}
+.nav-link.active-link::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -6px;
+  width: 100%;
+  height: 2px;
+  background-color: #ffd369;
+  border-radius: 2px;
+}

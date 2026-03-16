@@ -1,0 +1,54 @@
+.reports-container {
+  min-height: 80vh;
+}
+
+.reports-title {
+  font-weight: 600;
+  color: var(--text);
+}
+
+/* Summary Cards */
+.report-card {
+  padding: 20px;
+  border-radius: 15px;
+  color: #fff;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.08);
+  transition: 0.3s ease;
+}
+
+.report-card:hover {
+  transform: translateY(-5px);
+}
+
+.report-card h6 {
+  font-size: 14px;
+  opacity: 0.9;
+}
+
+.report-card h4 {
+  font-weight: 600;
+}
+
+/* Color Variants */
+.report-card.income {
+  background: linear-gradient(135deg, #00b09b, #96c93d);
+}
+
+.report-card.expense {
+  background: linear-gradient(135deg, #ff416c, #ff4b2b);
+}
+
+.report-card.balance {
+  background: linear-gradient(135deg, #667eea, #764ba2);
+}
+
+.report-card.savings {
+  background: linear-gradient(135deg, #f7971e, #ffd200);
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .report-card {
+    text-align: center;
+  }
+}

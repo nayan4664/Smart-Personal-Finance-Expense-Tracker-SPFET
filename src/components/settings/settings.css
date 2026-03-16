@@ -1,0 +1,8 @@
+ .card p {
+  margin-bottom: 12px;
+}
+ .card {
+  background-color: var(--card-bg);
+  color: var(--text);
+  border: 1px solid var(--card-border);
+}

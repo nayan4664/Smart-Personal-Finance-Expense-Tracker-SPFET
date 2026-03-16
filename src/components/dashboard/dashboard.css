@@ -1,0 +1,71 @@
+/* Dashboard Container */
+.dashboard-container {
+  min-height: 80vh;
+}
+
+.dashboard-title {
+  font-weight: 600;
+  color: var(--text);
+}
+
+/* Summary Cards */
+.summary-card {
+  padding: 20px;
+  border-radius: 15px;
+  color: #fff;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.08);
+  transition: 0.3s ease;
+}
+
+.summary-card h6 {
+  font-size: 14px;
+  opacity: 0.9;
+}
+
+.summary-card h3 {
+  font-weight: 600;
+}
+
+.summary-card:hover {
+  transform: translateY(-5px);
+}
+
+/* Color Variants */
+.balance-card {
+  background: linear-gradient(135deg, #667eea, #764ba2);
+}
+
+.income-card {
+  background: linear-gradient(135deg, #00b09b, #96c93d);
+}
+
+.expense-card {
+  background: linear-gradient(135deg, #ff416c, #ff4b2b);
+}
+
+.savings-card {
+  background: linear-gradient(135deg, #f7971e, #ffd200);
+}
+
+/* Recent Transactions Card */
+.recent-card {
+  border-radius: 15px;
+}
+
+.table thead {
+  background-color: var(--card-bg);
+  font-size: 14px;
+}
+
+.table td,
+.table th {
+  vertical-align: middle;
+  color: var(--text);
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .summary-card {
+    text-align: center;
+  }
+}
